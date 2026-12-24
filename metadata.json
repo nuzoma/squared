@@ -1,0 +1,8 @@
+{
+  "name": "Chess Habit",
+  "description": "A quiet daily chess coach that picks your mission, tracks your streak, trains tactics, and remembers what you keep getting wrong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

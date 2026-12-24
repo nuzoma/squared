@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Exact warm cream + espresso + matcha palette from attached inspiration */
+  --color-backdrop: #F1E3D8;
+  --color-canvas: #FDF8EE;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F7F0E4;
+  --color-ink: #332724;
+  --color-ink-muted: #6C5E57;
+  --color-ink-subtle: #8C7E76;
+  --color-rule: #EEE6DC;
+  --color-rule-strong: #332724;
+
+  /* Signature matcha emerald score ring & accents */
+  --color-club: #2FB178;
+  --color-club-hover: #259564;
+  --color-club-soft: #E3F6EC;
+  --color-club-ink: #143024;
+
+  /* Sky-blue verified scallop accent */
+  --color-sky-badge: #95C3F3;
+
+  /* Warm honey notice */
+  --color-warn-bg: #FFF3D6;
+  --color-warn-border: #332724;
+  --color-warn-ink: #4A3110;
+
+  /* Coral error */
+  --color-danger: #C93B32;
+  --color-danger-soft: #FDECEA;
+
+  /* Harmonized chessboard squares */
+  --color-board-light: #F6EFE0;
+  --color-board-dark: #58A07D;
+  --color-board-selected: #F2CB6B;
+  --color-board-last: #CFE6A8;
+  --color-board-hint: #9AE0B8;
+  --color-board-wrong: #F2A8A2;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-backdrop);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-backdrop);
+    color: var(--color-ink);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ink-card {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-ink);
+  border-radius: 24px;
+}
+
+.ink-pill-shadow {
+  box-shadow: 0 2px 0 rgba(51, 39, 36, 0.08);
+}
+
+.ink-sheet-frame {
+  box-shadow: 4px 5px 0 #332724;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
